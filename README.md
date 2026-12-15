@@ -110,7 +110,7 @@ We say this plainly, because a driver's money depends on it:
 - **Cooperation & integrations** (TMS, factoring, load boards): [rateconcheck.app/partners](https://rateconcheck.app/partners/)
 - **Press kit:** [rateconcheck.app/press](https://rateconcheck.app/press/)
 - **Email:** info@rateconcheck.app
-- **Telegram:** [t.me/rateconcheck](https://t.me/rateconcheck) · **Instagram:** [@rateconcheck](https://www.instagram.com/rateconcheck/) · **Facebook:** [RateCon Check](https://www.facebook.com/profile.php?id=61596864995999)
+- **Telegram:** [t.me/rateconcheck](https://t.me/rateconcheck) · **Instagram:** [@rateconcheck](https://www.instagram.com/rateconcheck/) · **Facebook:** [RateCon Check](https://www.facebook.com/rateconcheck/)
 
 ## About this repository
 

@@ -58,6 +58,6 @@ The RateCon Check team can speak to these topics:
 - Press kit: [rateconcheck.app/press](https://rateconcheck.app/press/)
 - Telegram: [t.me/rateconcheck](https://t.me/rateconcheck)
 - Instagram: [@rateconcheck](https://www.instagram.com/rateconcheck/)
-- Facebook: [RateCon Check](https://www.facebook.com/profile.php?id=61596864995999)
+- Facebook: [RateCon Check](https://www.facebook.com/rateconcheck/)
 
 Made for drivers.
